@@ -71,7 +71,6 @@ public class ResStringValue extends ResScalarValue {
             return val;
         }
         //return "\\ " + val.trim();
-
-        return val.trim();
+        return "\\u0003" + val.trim();
     }
 }

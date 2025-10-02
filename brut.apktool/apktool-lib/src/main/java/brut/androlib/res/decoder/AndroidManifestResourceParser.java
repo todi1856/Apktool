@@ -54,7 +54,7 @@ public class AndroidManifestResourceParser extends AXmlResourceParser {
         // the value as an int or float (depending on aapt version), breaking the original
         // app functionality.
         //return "\\ " + value.trim();
-        return value.trim();
+        return "\\u0003" + value.trim();
     }
 
     private boolean isNumericStringMetadataAttributeValue(int index, String value) {
