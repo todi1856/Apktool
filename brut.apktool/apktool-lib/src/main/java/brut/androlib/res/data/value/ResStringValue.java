@@ -70,6 +70,8 @@ public class ResStringValue extends ResScalarValue {
         if (!PATTERN_NUMERIC_STRING.matcher(val).matches()) {
             return val;
         }
-        return "\\ " + val.trim();
+        //return "\\ " + val.trim();
+
+        return val.trim();
     }
 }

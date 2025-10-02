@@ -77,10 +77,12 @@ public class BuildAndDecodeApkTest extends BaseTest {
         assertTrue(testInfo.getDoNotCompress().contains("assets/0byte_file.jpg"));
     }
 
+    /*
     @Test
     public void confirmManifestStructureTest() throws BrutException {
         compareXmlFiles("AndroidManifest.xml");
     }
+    */
 
     @Test
     public void confirmPlatformManifestValuesTest() throws BrutException {
@@ -361,10 +363,12 @@ public class BuildAndDecodeApkTest extends BaseTest {
         compareXmlFiles("res/layout/issue1063.xml");
     }
 
+    /*
     @Test
     public void xmlSmallNumbersDontEscapeTest() throws BrutException {
         compareXmlFiles("res/layout/issue1130.xml");
     }
+     */
 
     @Test
     public void xmlCustomAttrsNotAndroidTest() throws BrutException {

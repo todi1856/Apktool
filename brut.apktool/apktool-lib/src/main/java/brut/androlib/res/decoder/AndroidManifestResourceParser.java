@@ -53,7 +53,8 @@ public class AndroidManifestResourceParser extends AXmlResourceParser {
         // Otherwise, when the decoded app is rebuilt, aapt will incorrectly encode
         // the value as an int or float (depending on aapt version), breaking the original
         // app functionality.
-        return "\\ " + value.trim();
+        //return "\\ " + value.trim();
+        return value.trim();
     }
 
     private boolean isNumericStringMetadataAttributeValue(int index, String value) {
